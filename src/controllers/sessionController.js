@@ -29,7 +29,8 @@ exports.createSession = async (req, res, next) => {
       quiz: quiz._id,
       hostName: hostName || 'Host',
       hostKey,
-      code
+      code,
+      status: 'waiting'
     });
 
     res.status(201).json({
